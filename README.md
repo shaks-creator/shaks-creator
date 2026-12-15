@@ -17,7 +17,7 @@
 
 I work on both sides of security.
 
-- **Defence:** SOC L1 Analyst at a Kenyan commercial bank. I triage alerts, analyse phishing, escalate incidents to L2, write incident reports and help tune detection rules.
+- **Defence:** SOC Analyst. I triage alerts, analyse phishing, escalate incidents to L2, write incident reports and help tune detection rules.
 - **Offence:** independent penetration tester for web applications, APIs and Android apps. I focus on authentication, authorisation and cross-role data access (BOLA/BFLA), and write reproducible, CVSS v3.1-rated reports.
 - **AI:** since December 2025 I've annotated training data and rated model responses for Uber AI Solutions, judging whether answers are actually correct.
 
