@@ -21,7 +21,7 @@ I work on both sides of security.
 - **Offence:** independent penetration tester for web applications, APIs and Android apps. I focus on authentication, authorisation and cross-role data access (BOLA/BFLA), and write reproducible, CVSS v3.1-rated reports.
 - **AI:** since December 2025 I've annotated training data and rated model responses for Uber AI Solutions, judging whether answers are actually correct.
 
-🎓 BSc Information Security & Forensics, KCA University (Second Class Honours, Upper Division) · Former Vice Chairperson, KCA University CTF Team
+🎓 BSc Information Security & Forensics, KCA University (Second Class Honours, Upper Division)
 
 ---
 
