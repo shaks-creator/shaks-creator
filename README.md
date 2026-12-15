@@ -20,27 +20,6 @@ I work on both sides of security.
 - **Defence:** SOC Analyst. I triage alerts, analyse phishing, escalate incidents to L2, write incident reports and help tune detection rules.
 - **Offence:** independent penetration tester for web applications, APIs and Android apps. I focus on authentication, authorisation and cross-role data access (BOLA/BFLA), and write reproducible, CVSS v3.1-rated reports.
 - **AI:** since December 2025 I've annotated training data and rated model responses for Uber AI Solutions, judging whether answers are actually correct.
-
-🎓 BSc Information Security & Forensics, KCA University (Second Class Honours, Upper Division)
-
----
-
-### 🔍 Recent work
-
-| Engagement | What I did |
-| :--- | :--- |
-| **Health-tech platform** (2026, lead) | Web app & API assessment of patient, agent, clinic and admin portals, under a signed testing authorisation |
-| **Event networking app** (2026, via Cyber Guard Africa) | Grey-box mobile & API VAPT: JWT/session testing, PostgreSQL RLS, serverless functions; co-authored the approved report |
-| **Sidian Bank** (2026, attaché) | API and web app pentesting of corporate banking systems; Docker image scanning with Trivy |
-| **Bug bounty** (2025 – present) | Independent researcher on Hacker Savannah, Bugcrowd and Intigriti |
-
-### 🧪 Lab projects
-
-- **LockBit 5.0 incident response:** endpoint telemetry with Velociraptor and Sysmon, threat hunting, IOC extraction, and an automated n8n threat-intel pipeline
-- **C2 simulation & Windows exploitation:** Metasploit, Sliver and Empire payloads; EternalBlue (MS17-010) reproduced in an isolated lab
-- **Web & mobile labs:** VulnBank (SQLi, XSS, JWT manipulation); Beetle Bug CTF APK analysis with JADX, APKTool and Frida
-- **Automation:** Python and Bash tools for subdomain recon and password-entropy analysis
-
 ---
 
 ### 🧰 Toolkit
